@@ -1,0 +1,10 @@
+/vendor/
+composer.lock
+.idea
+.DS_Store
+node_modules/
+npm-debug.log
+yarn-error.log
+coverage
+.phpunit.cache
+.phpunit.result.cache

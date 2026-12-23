@@ -1,0 +1,51 @@
+{
+  "name": "sharpapi/php-document-translator",
+  "description": "Pure PHP client for SharpAPI Document Translation (translates whole DOCX, XLSX, JSON, YAML and PO files, keeping formatting, keys and placeholders).",
+  "type": "library",
+  "license": "MIT",
+  "keywords": [
+    "SharpAPI",
+    "translation",
+    "document translation",
+    "docx",
+    "xlsx",
+    "localization",
+    "i18n",
+    "php"
+  ],
+  "homepage": "https://sharpapi.com/",
+  "authors": [
+    {
+      "name": "A2Z WEB LTD",
+      "homepage": "https://sharpapi.com/"
+    }
+  ],
+  "require": {
+    "php": "^8.1",
+    "ext-json": "*",
+    "sharpapi/php-core": "^1.5.0",
+    "guzzlehttp/guzzle": "^7.8.2|^8.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "SharpAPI\\DocumentTranslator\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "SharpAPI\\DocumentTranslator\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "vendor/bin/phpunit"
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "support": {
+    "source": "https://github.com/sharpapi/php-document-translator",
+    "issues": "https://github.com/sharpapi/php-document-translator/issues"
+  }
+}
